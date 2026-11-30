@@ -1,3 +1,10 @@
-header {
-  color: aqua;
+:root {
+  --primary-color: #283618;
+  --secondary-color: #445128;
+  --tertiary-color: #93987C;
+  --light-text-color: #ffffff;
+  --dark-text-color: #283618;
+}
+
+  background-color: var(--primary-color);
 }
