@@ -1,10 +1,12 @@
 :root {
   --primary-color: #283618;
   --secondary-color: #445128;
-  --tertiary-color: #93987C;
+  --tertiary-color: #93987c;
   --light-text-color: #ffffff;
   --dark-text-color: #283618;
 }
 
+header {
   background-color: var(--primary-color);
+  color: var(--light-text-color);
 }
