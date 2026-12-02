@@ -2,7 +2,7 @@
   --primary-color: #283618;
   --secondary-color: #445128;
   --tertiary-color: #93987c;
-  --light-text-color: #ffffff;
+  --light-text-color: #fefae0;
   --dark-text-color: #283618;
 }
 
@@ -23,9 +23,21 @@ body {
 }
 
 header {
+  overflow: hidden;
   background-color: var(--primary-color);
   color: var(--light-text-color);
-  font
+  padding: 20px 10px;
+}
+
+header a {
+  float: left;
+  color: black;
+  text-align: center;
+  padding: 12px;
+  text-decoration: none;
+  font-size: 18px;
+  line-height: 25px;
+  border-radius: 4px;
 }
 
 .menuBar {
