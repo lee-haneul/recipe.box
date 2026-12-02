@@ -27,3 +27,10 @@ header {
   color: var(--light-text-color);
   font
 }
+
+.menuBar {
+  width: 35px;
+  height: 5px;
+  background-color: black;
+  margin: 6px 0;
+}
