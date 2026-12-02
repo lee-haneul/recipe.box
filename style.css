@@ -31,6 +31,6 @@ header {
 .menuBar {
   width: 35px;
   height: 5px;
-  background-color: black;
+  background-color: var(--light-text-color);
   margin: 6px 0;
 }
