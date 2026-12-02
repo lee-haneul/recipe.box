@@ -23,13 +23,13 @@ body {
   font-family: "Instrument Serif", serif;
 }
 
-header {
+.header {
   overflow: hidden;
   background-color: var(--primary-color);
   padding: 20px;
 }
 
-header a {
+.header a {
   float: left;
   color: var(--light-text-color);
   text-align: center;
