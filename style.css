@@ -29,16 +29,13 @@ body {
   padding: 20px 10px;
 }
 
-.header title {
-  font-size: 48px;
-}
-
 .header a {
   float: left;
   color: var(--light-text-color);
   text-align: center;
   padding: 12px;
   text-decoration: none;
+  font-size: 48px;
   line-height: 25px;
   border-radius: 4px;
 }
