@@ -24,6 +24,8 @@ body {
 }
 
 .header {
+  height: 90px;
+  width: 100%;
   overflow: hidden;
   background-color: var(--primary-color);
   padding: 20px 10px;
