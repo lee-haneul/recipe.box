@@ -62,3 +62,18 @@ body {
   background-color: var(--light-text-color);
   margin: 5px 0;
 }
+
+.recipe-category {
+  display: flex;
+  justify-content: space-between;
+}
+
+.category-button {
+  height: 65px;
+  width: 350px;
+
+  text-transform: uppercase;
+  color: var(--light-text-color);
+  font-family: "Instrument Serif", serif;
+  font-size: 36px;
+}
