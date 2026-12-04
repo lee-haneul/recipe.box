@@ -30,22 +30,30 @@ body {
   height: 90px;
   width: 100%;
   overflow: hidden;
+  position: fixed;
+  top: 0;
+
+  /*flex box evenly spacing the elements within the header*/
+  display: flex;
+  justify-content: space-between;
+
+  align-items: center;
   box-sizing: border-box; /*stops horizontal scroll*/
   background-color: var(--primary-color);
 }
 
-.header a {
+.title {
   float: left;
   color: var(--light-text-color);
   text-align: center;
-  padding: 12px;
   text-decoration: none;
   font-size: 48px;
   border-radius: 4px;
+  padding: 30px;
 }
 
 .menuIcon {
-  float: right;
+  padding: 30px;
 }
 
 .menuBar {
