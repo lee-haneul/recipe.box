@@ -28,7 +28,6 @@ body {
   width: 100%;
   overflow: hidden;
   background-color: var(--primary-color);
-  padding: 20px 10px;
 }
 
 .header a {
