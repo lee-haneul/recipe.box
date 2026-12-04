@@ -1,3 +1,4 @@
+/*color var*/
 :root {
   --primary-color: #283618;
   --secondary-color: #445128;
@@ -21,12 +22,15 @@
 body {
   background-color: var(--secondary-color);
   font-family: "Instrument Serif", serif;
+  margin: 0;
+  padding: 0;
 }
 
 .header {
   height: 90px;
   width: 100%;
   overflow: hidden;
+  box-sizing: border-box; /*stops horizontal scroll*/
   background-color: var(--primary-color);
 }
 
