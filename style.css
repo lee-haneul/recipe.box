@@ -5,6 +5,7 @@
   --tertiary-color: #93987c;
   --light-text-color: #fefae0;
   --dark-text-color: #283618;
+  --alt-text-color: #e8c19f;
 }
 
 /*.instrument-serif-regular {
@@ -80,10 +81,23 @@ body {
   font-family: "Instrument Serif", serif;
   font-size: 36px;
 
-  background: rgb(255, 255, 255, 0.15);
+  background: rgb(from var(--secondary-color) r g b, 0.15);
   backdrop-filter: blur(12px) saturate(120%);
   border: 1px solid rgb(255, 255, 255, 0.3);
   box-shadow:
     inset 10px 10px 80px rgb(255, 255, 255, 0.2),
-    0 8px 24px rgb(0, 0, 0, 0.12);
+    0 8px 24px rgb(0, 0, 0, 0);
+
+  transition: 0s;
+}
+
+.category-button:hover {
+  color: var(--alt-text-color);
+
+  background: rgb(from var(--secondary-color) r g b, 0.15);
+  backdrop-filter: blur(12px) saturate(120%);
+  border: 1px solid rgb(188, 108, 37, 0.3);
+  box-shadow:
+    inset 10px 10px 80px rgb(188, 108, 37, 0.3),
+    0 8px 24px rgb(0, 0, 0, 0.1);
 }
