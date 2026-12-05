@@ -30,7 +30,7 @@ body {
   height: 90px;
   width: 100%;
   overflow: hidden;
-  /*position: fixed;*/
+  position: fixed;
   top: 0;
 
   /*flex box evenly spacing the elements within the header*/
@@ -65,17 +65,25 @@ body {
 
 .recipe-category {
   display: flex;
+  margin-top: 135px;
   justify-content: space-between;
 }
 
 .category-button {
   height: 65px;
   width: 350px;
+  border-radius: 2px;
+
+  color: var(--light-text-color);
 
   text-transform: uppercase;
-  color: var(--light-text-color);
   font-family: "Instrument Serif", serif;
   font-size: 36px;
 
-  background: (254 250 224, 0.15);
+  background: rgb(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px) saturate(120%);
+  border: 1px solid rgb(255, 255, 255, 0.3);
+  box-shadow:
+    inset 10px 10px 80px rgb(255, 255, 255, 0.2),
+    0 8px 24px rgb(0, 0, 0, 0.12);
 }
