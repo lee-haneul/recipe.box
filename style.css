@@ -76,4 +76,6 @@ body {
   color: var(--light-text-color);
   font-family: "Instrument Serif", serif;
   font-size: 36px;
+
+  background: (254 250 224, 0.15);
 }
